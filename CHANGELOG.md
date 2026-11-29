@@ -5,6 +5,13 @@ All notable changes to this project are documented here. Headings use
 
 ## [Unreleased]
 
+## [0.4.6] - 2026-11-29
+
+### Changed
+
+- Dependency updates: modernc.org/sqlite 1.63.0, @sveltejs/kit 3.4.0,
+  @sveltejs/vite-plugin-svelte 7.3.2, svelte 5.59.1, vitest 5.1.1.
+
 ## [0.4.5] - 2026-11-22
 
 ### Changed
