@@ -5,6 +5,14 @@ All notable changes to this project are documented here. Headings use
 
 ## [Unreleased]
 
+## [0.4.7] - 2026-12-05
+
+### Changed
+
+- Dependency updates: k8s.io/api, apimachinery and client-go 0.37.3,
+  modernc.org/sqlite 1.64.0. Web: @sveltejs/kit 3.4.1, svelte 5.59.2,
+  vite 8.4.1, vitest 5.1.2.
+
 ## [0.4.6] - 2026-11-29
 
 ### Changed
