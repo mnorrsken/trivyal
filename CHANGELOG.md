@@ -5,6 +5,16 @@ All notable changes to this project are documented here. Headings use
 
 ## [Unreleased]
 
+## [0.4.8] - 2026-12-11
+
+### Security
+
+- Build with Go 1.27.5, which fixes standard library CVE-2026-97044,
+  CVE-2026-97048, CVE-2026-97049, CVE-2026-97050 and CVE-2026-97053
+  (net/http, mime/multipart, encoding/json, IDNA).
+- golang.org/x/net 0.64.0 (CVE-2026-97044, IDNA excessive CPU). Also
+  x/sys 0.50.0, x/term 0.48.0, x/text 0.44.0.
+
 ## [0.4.7] - 2026-12-05
 
 ### Changed
