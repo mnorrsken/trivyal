@@ -5,6 +5,14 @@ All notable changes to this project are documented here. Headings use
 
 ## [Unreleased]
 
+## [0.4.9] - 2026-12-12
+
+### Changed
+
+- Dependency updates: go-oidc 3.22.0, k8s.io/api and apimachinery 0.37.4.
+  Web: @sveltejs/kit 3.5.2, @sveltejs/vite-plugin-svelte 7.3.3,
+  svelte 5.60.2, vite 8.4.2.
+
 ## [0.4.8] - 2026-12-11
 
 ### Security
