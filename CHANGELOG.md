@@ -5,6 +5,13 @@ All notable changes to this project are documented here. Headings use
 
 ## [Unreleased]
 
+## [0.4.10] - 2026-12-20
+
+### Changed
+
+- Dependency updates: k8s.io/client-go 0.37.4. Web: @sveltejs/kit 3.5.3,
+  svelte 5.61.1, svelte-check 4.8.1, vite 8.4.4, @types/node 24.19.5.
+
 ## [0.4.9] - 2026-12-12
 
 ### Changed
